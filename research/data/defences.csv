@@ -1,0 +1,13 @@
+model,subject,NSW,VIC,QLD,TAS,WA,SA
+24,Preservation of other defences,24,24,24,24,24,22
+25,Justification,25,25,25,25,25,23
+26,Contextual truth,26,26,26,26,26,24
+27,Absolute privilege,27,27,27,27,27,25
+28,Public documents,28,28,28,28,28,26
+29,Fair reporting of public proceedings,29,29,29,29,29,27
+29A,Public interest publication,29A,29A,29A,29A,,27A
+30,Qualified privilege,30,30,30,30,30,28
+30A,Scientific or academic peer review,30A,30A,30A,30A,,28A
+31,Honest opinion,31,31,31,31,31,29
+31A,Digital intermediaries,31A,31A,31A,31A,,
+32,Innocent dissemination,32,32,32,32,32,30
