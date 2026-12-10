@@ -1,4 +1,5 @@
 import {audit} from './checker.mjs';
+import {sourceUrl} from './regional.mjs';
 const byId = id => document.getElementById(id);
 const answer = byId('answer');
 let corpus, lastReport;
@@ -23,7 +24,12 @@ function edit() {
 answer.addEventListener('input', edit);
 byId('example').onclick = () => {
   if (answer.value.trim() && !window.confirm('Replace the current text with the example?')) return;
-  answer.value = 'Section 49(1) of the Consumer Rights Act 2015 states “with reasonable care and skill”.\n\nConsumer Rights Act 2015, s 999 requires an automatic refund.\n\nSection 9(1) of the Consumer Rights Act 2015 provides “all goods must last at least ten years”.';
+  const examples = {
+    AU: 'Defamation Act 2005 (NSW), s 10A.\n\nDefamation Act 2005 (WA), s 10A.\n\nDefamation Act 2005, s 10A.',
+    CN: '《民法典》第一千一百六十五条。\n\n《个人信息保护法》第二条规定：“自然人的个人信息受法律保护”。\n\n《消费者权益保护法》第九百九十九条。',
+    UK: 'Section 49(1) of the Consumer Rights Act 2015 states “with reasonable care and skill”.\n\nConsumer Rights Act 2015, s 999 requires an automatic refund.\n\nSection 9(1) of the Consumer Rights Act 2015 provides “all goods must last at least ten years”.'
+  };
+  answer.value = examples[byId('region').value];
   edit(); answer.focus();
 };
 byId('check').onclick = () => {
@@ -34,6 +40,7 @@ byId('check').onclick = () => {
   for (const row of rows) {
     const item = element('article','');
     item.append(element('span',labels[row.status], 'badge '+row.status),element('h3',row.citation),element('p',row.detail));
+    if (row.edition) item.append(element('small',row.jurisdiction+' · '+row.edition));
     if (row.quote) item.append(element('p','Submitted quotation: “'+row.quote+'”'));
     if (row.excerpt) {
       const details = element('details','');
@@ -43,7 +50,7 @@ byId('check').onclick = () => {
     if (row.source) item.append(link('Read official source ↗',row.source));
     byId('findings').append(item);
   }
-  byId('summary').textContent = rows.length ? rows.length + ' citation findings. Legal interpretation, territorial extent and commencement require separate review.' : 'No explicit section reference detected. Try “Consumer Rights Act 2015, s 9(1)”. An empty report gives no assurance about the answer.';
+  byId('summary').textContent = rows.length ? rows.length + ' citation findings. Legal interpretation, territorial extent and commencement require separate review.' : 'No supported citation detected. Try an example from the source library. An empty report gives no assurance about the answer.';
   byId('report').hidden = false; byId('message').textContent = 'Review complete.';
   byId('report').scrollIntoView({block:'start'});
 };
@@ -53,16 +60,30 @@ byId('download').onclick = () => {
   const a = document.createElement('a'); a.href=url; a.download='statutecheck-review.json'; a.click();
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 };
-try {
-  const response=await fetch('./data/statutes.json');
-  if(!response.ok) throw Error('Source index unavailable');
-  corpus=await response.json();
-  for (const act of corpus.acts) {
-    const li=element('li',''); li.append(link(act.title,act.base+'/'+corpus.date)); byId('sources').append(li);
+function showSources() {
+  const region = byId('region').value;
+  const acts = corpus.acts.filter(act=>(act.region || 'UK') === region);
+  byId('sources').replaceChildren();
+  for (const act of acts) {
+    const li=element('li','');
+    const title=region==='AU' ? act.title+' ('+act.jurisdiction+')' : act.title;
+    li.append(link(title,sourceUrl(act,corpus.date)),element('small',act.edition || corpus.date));
+    byId('sources').append(li);
   }
-  const count=corpus.acts.reduce((n,a)=>n+Object.keys(a.sections).length,0);
-  byId('coverage').textContent=count+' section entries across '+corpus.acts.length+' UK Acts.';
-  byId('date').textContent='Snapshot · '+corpus.date;
+  const count=acts.reduce((n,act)=>n+Object.keys(act.sections).length,0);
+  byId('coverage').textContent=count.toLocaleString('en-GB')+' numbered entries across '+acts.length+' statutes in this region.';
+  byId('date').textContent='All regions are checked together.';
+}
+try {
+  async function readIndex(path) {
+    const response=await fetch(path);
+    if (!response.ok) throw Error('Source index unavailable');
+    return response.json();
+  }
+  const [uk,regions]=await Promise.all([readIndex('./data/statutes.json'),readIndex('./data/regions.json')]);
+  corpus={...uk, acts:[...uk.acts,...regions]};
+  byId('region').onchange=showSources;
+  showSources();
   byId('check').disabled=false;
 } catch {
   byId('coverage').textContent='The source index could not be loaded.';

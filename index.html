@@ -1,16 +1,16 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Check section references and statutory quotations in AI-generated legal answers against dated UK legislation.">
+<meta name="description" content="Check section references and statutory quotations in AI-generated legal answers against selected UK, Australian and mainland Chinese statutes.">
 <meta name="referrer" content="no-referrer"><title>StatuteCheck · Legal citation review</title>
 <link rel="stylesheet" href="style.css"></head>
 <body><a class="skip" href="#answer">Skip to answer</a>
 <header><div class="wrap bar"><a class="brand" href="./"><span class="mark" aria-hidden="true">§</span> StatuteCheck</a><nav><a href="#library">Source library</a><a href="guide.html">Field guide</a></nav></div></header>
-<main class="wrap"><div class="intro"><div class="eyebrow">UK LEGISLATION</div><h1>Legal citation review<span>.</span></h1><p>Trace the sections and quotations in an AI-generated answer back to the legislation.</p></div>
+<main class="wrap"><div class="intro"><div class="eyebrow">UK · AUSTRALIA · 中国大陆</div><h1>Legal citation review<span>.</span></h1><p>Trace the sections and quotations in an AI-generated answer back to the legislation.</p></div>
 <div class="desk"><section class="editor"><div class="panelhead"><h2><label for="answer">Answer to review</label></h2><button id="example" class="linkbtn">Load example</button></div>
-<textarea id="answer" maxlength="30000" spellcheck="false" placeholder="Paste an answer that cites an Act and section, e.g. section 9(1) of the Consumer Rights Act 2015."></textarea>
+<textarea id="answer" maxlength="30000" spellcheck="false" placeholder="Paste a legal answer with references such as Defamation Act 2005 (NSW), s 10A or 《民法典》第十条。"></textarea>
 <div class="editorfoot"><button class="primary" id="check" disabled>Check citations <span aria-hidden="true">→</span></button><span id="count">0 / 30,000</span></div>
 <p class="note">Your text is processed in this browser and stays on this device.</p></section>
-<aside id="library"><div class="eyebrow">REFERENCE COLLECTION</div><h2>Source library</h2><p id="coverage">Loading official source index…</p><ul id="sources"></ul><small id="date"></small></aside></div>
+<aside id="library"><div class="eyebrow">REFERENCE COLLECTION</div><h2>Source library</h2><p id="coverage">Loading official source index…</p><label for="region">Browse by region</label> <select id="region"><option value="UK">United Kingdom</option><option value="AU">Australia</option><option value="CN">中国大陆</option></select><ul id="sources"></ul><small id="date"></small></aside></div>
 <div id="message" role="status" aria-live="polite"></div>
 <section id="report" hidden><div class="panelhead"><h2>Review findings</h2><button id="download" class="linkbtn">Export JSON ↓</button></div><p id="summary"></p><div id="findings"></div></section>
 </main><footer class="wrap"><span>StatuteCheck</span><a href="guide.html">Method &amp; attribution</a><a href="https://github.com/cowwwww/StatuteCheck">GitHub ↗</a></footer><script type="module" src="app.mjs"></script></body></html>

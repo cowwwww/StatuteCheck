@@ -1,7 +1,7 @@
 StatuteCheck
 ============
 
-Check statutory references in AI-generated legal answers against a versioned collection of UK legislation. The reviewer resolves section and subdivision numbers, compares adjacent direct quotations, and links each resolved citation to the official point-in-time text.
+Check statutory references in AI-generated legal answers against dated UK, Australian and mainland Chinese sources. The reviewer resolves section and subdivision numbers, compares adjacent direct quotations, and links each resolved citation to the official point-in-time text.
 
 `Open the citation checker <https://cowwwww.github.io/StatuteCheck/>`_ · `Read the field guide <https://cowwwww.github.io/StatuteCheck/guide.html>`_
 
@@ -15,7 +15,9 @@ For example, compare an identifiable pinpoint, **Consumer Rights Act 2015, s 9(2
 Scope
 -----
 
-The index contains the main bodies of the Consumer Rights Act 2015, Equality Act 2010, Theft Act 1968 and Fraud Act 2006. The workspace displays the snapshot date and section count. Schedules, case law, applicability, amendments awaiting incorporation and semantic assessment of legal arguments require further review. Use the full Act title and year beside each section. Unknown Acts and unresolved subdivisions produce a review finding. Unrecognised citation syntax may produce no finding.
+The UK index contains the Consumer Rights Act 2015, Equality Act 2010, Theft Act 1968 and Fraud Act 2006. The Australian index covers the Defamation Acts of NSW, Victoria, Queensland, Western Australia, South Australia, Tasmania and the NT, plus the ACT Civil Law (Wrongs) Act. Include the jurisdiction in parentheses. Official section directories support location checks across all eight jurisdictions. Queensland, Tasmania and WA also provide searchable statutory excerpts. For directory entries, quotations and finer pinpoints require source inspection.
+
+The mainland China index covers 1,397 articles of the Civil Code, Personal Information Protection Law and Consumer Rights Protection Law. Chinese citations accept Arabic or Chinese numerals and full or short titles. For example, paste 《民法典》第一千一百六十五条. Editions are listed per statute. The workspace displays the snapshot date and section count. Schedules, case law, applicability, amendments awaiting incorporation and semantic assessment of legal arguments require further review. Use the full Act title and year beside each section. Unknown Acts and unresolved subdivisions produce a review finding. Unrecognised citation syntax may produce no finding.
 
 Implementation
 --------------
@@ -39,4 +41,15 @@ To regenerate the index for a chosen legislative date, run the importer with Pyt
 
     python3 tools/build_index.py 2026-12-10
 
-The tests cover nested pinpoints, missing sections, unknown Acts, detached references, quote boundaries and source provenance. Source data contains public sector information licensed under the `Open Government Licence v3.0 <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>`_.
+The tests cover nested pinpoints, missing sections, unknown Acts, detached references, quote boundaries and source provenance. UK source data contains public sector information licensed under the `Open Government Licence v3.0 <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/>`_.
+
+Regional source maintenance
+---------------------------
+
+With Python, curl, lxml and pypdf installed, run
+``python3 tools/build_regional.py /path/to/source-cache`` to regenerate
+``data/regions.json``. Use a fresh cache to fetch new sources. Review the
+published edition, content digest and official register on every update.
+The NSW and ACT PDF section-to-page directories are transcribed from the
+official tables of contents in the linked editions. Refresh those mappings
+when changing the edition. Each regional finding records its own edition.

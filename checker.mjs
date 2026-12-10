@@ -1,4 +1,4 @@
-// Resolve explicit UK Act and section references against a dated local index.
+import {chineseFindings, sourceUrl, titlePattern} from './regional.mjs';
 const marker = /(\bsections?|\bss?\.?|§§?)[ \t]*(\d+[a-zA-Z]*)([ \t]*(?:\([ \t]*[a-zA-Z0-9]+[ \t]*\)[ \t]*)*)/gi;
 const listTail = /^\s*(?:[-–—,]|and\b|to\b)\s*(?:s\.?\s*)?(?:\d|\()/i;
 const escape = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -8,9 +8,10 @@ const normalize = value => value.normalize('NFKC').toLowerCase()
 function identifyAct(before, after, acts) {
   const candidates = [];
   for (const act of acts) {
-    const title = escape(act.title);
-    const left = before.match(new RegExp('\\b' + title + '(?:\\s*\\(UK\\))?[,;: \\t]*$', 'i'));
-    const right = after.match(new RegExp('^[ \\t,]*(?:(?:of|under)\\s+)?(?:the\\s+)?' + title + '\\b(?:\\s*\\(UK\\))?', 'i'));
+    if (act.region === 'CN') continue;
+    const title = titlePattern(act, escape(act.title) + '\\b');
+    const left = before.match(new RegExp('\\b' + title + '[,;: \\t]*$', 'i'));
+    const right = after.match(new RegExp('^[ \\t,]*(?:(?:of|under)\\s+)?(?:the\\s+)?' + title, 'i'));
     // A longer named Act can share a suffix with an indexed title.
     const prefix = left ? before.slice(0, left.index) : '';
     const extendedTitle = /\b[A-Z][a-z]+\s+$/.test(prefix) &&
@@ -29,7 +30,7 @@ function associatedQuote(left, right) {
 }
 
 export function audit(input, corpus) {
-  const findings = [];
+  const findings = chineseFindings(input, corpus.acts.filter(a => a.region === 'CN'));
   for (const match of input.matchAll(marker)) {
     const raw = match[0].trimEnd();
     const before = input.slice(Math.max(0, match.index - 260), match.index);
@@ -46,17 +47,31 @@ export function audit(input, corpus) {
       row.detail = 'Additional pinpoint notation needs manual review.'; continue;
     }
     if (!owner || /^\s*\((?:Cth|NSW|Vic|Qld|NZ|WA|SA|Tas|ACT|NT)\)/i.test(input.slice(end))) {
-      row.detail = 'A supported UK Act could not be identified unambiguously next to this reference.'; continue;
+      row.detail = 'Act or jurisdiction unresolved. For Australian Acts include the jurisdiction, e.g. (NSW), beside the title and year.'; continue;
     }
     const {act} = owner;
     const number = match[2].toUpperCase();
     const parts = [...match[3].matchAll(/\(\s*([a-z0-9]+)\s*\)/gi)].map(m => m[1].toLowerCase());
     const section = act.sections[number];
-    row.source = act.base + '/' + corpus.date;
+    row.edition = act.edition || corpus.date;
+    row.jurisdiction = act.jurisdiction || 'UK';
+    row.source = sourceUrl(act, corpus.date);
     if (!section) {
       row.status = 'missing'; row.detail = 'This section number was not found in the indexed body of this Act.'; continue;
     }
-    row.source = act.base + '/section/' + number + '/' + corpus.date;
+    row.source = act.region === 'AU' ? act.base + (section.anchor || '') :
+      act.base + '/section/' + number + '/' + corpus.date;
+    if (section.inactive) {
+      row.detail = 'The register identifies an unused or repealed section. Review its legislative history.'; continue;
+    }
+    if (!section.blocks) {
+      const quote = associatedQuote(input.slice(Math.max(0,start-2000),start), input.slice(end,end+2000));
+      row.heading = section.heading;
+      row.quote = quote;
+      row.status = parts.length || quote ? 'review' : 'located';
+      row.detail = 'The official directory lists this section. Check its wording and subdivisions at the linked source.';
+      continue;
+    }
     row.heading = section.heading;
     const path = parts.join('-');
     if (path && !Object.hasOwn(section.blocks, path)) {
@@ -75,8 +90,9 @@ export function audit(input, corpus) {
     const found = quotedWords && lines.find(line => quotedWords.test(normalize(line)));
     row.excerpt = (found || lines.find(line => line.trim()) || '').slice(0, 900);
     if (quote) {
-      row.status = found ? 'quote' : 'mismatch';
+      row.status = found ? 'quote' : section.excerptOnly ? 'review' : 'mismatch';
       row.detail = found ? 'The quoted wording occurs in this provision.' :
+        section.excerptOnly ? 'This quotation was not located in the available excerpts. Check the complete official text.' :
         'The quoted wording was not found as a continuous passage in one indexed text block. Compare the source for edits or omissions.';
     } else {
       row.status = 'located'; row.detail = 'Reference located. Review the legal claim against the official text.';
@@ -86,8 +102,10 @@ export function audit(input, corpus) {
   const titles = /\b(?:[A-Z][\w’'-]*[ \t]+(?:(?:of|the|and|for)[ \t]+)?){1,8}Act[ \t]+\d{4}\b/g;
   for (const match of input.matchAll(titles)) {
     const title = match[0].replace(/^(?:(?:Under|See|The|In|Per|Compare)\s+)+/i, '');
-    const end = match.index + match[0].length;
-    const start = end - title.length;
+    const titleEnd = match.index + match[0].length;
+    const start = titleEnd - title.length;
+    const qualifier = input.slice(titleEnd).match(/^\s*\(([A-Za-z .]+)\)/)?.[0] || '';
+    const end = titleEnd + qualifier.length;
     if (findings.some(row => start < row.end && end > row.start)) continue;
     const adjacent = findings.find(row => row.status === 'review' && !row.source &&
       ((row.end <= start && /^\s*(?:(?:of|under)\s+)?(?:the\s+)?$/i.test(input.slice(row.end,start))) ||
@@ -98,12 +116,16 @@ export function audit(input, corpus) {
       adjacent.citation = input.slice(adjacent.start, adjacent.end);
       continue;
     }
-    const act = corpus.acts.find(item => normalize(item.title) === normalize(title));
-    findings.push({citation: title, start, end, status: 'review',
-      source: act ? act.base + '/' + corpus.date : null,
+    const citation = input.slice(start, end);
+    const act = corpus.acts.find(item => item.region !== 'CN' &&
+      new RegExp('^'+titlePattern(item,escape(item.title))+'$','i').test(citation));
+    findings.push({citation, start, end, status: 'review',
+      edition: act && (act.edition || corpus.date), jurisdiction: act && (act.jurisdiction || 'UK'),
+      source: act ? sourceUrl(act, corpus.date) : null,
       detail: act ? 'This Act is indexed. Supply an explicit section number to check a provision.' :
         'This Act title and year could not be resolved in this library. Check the jurisdiction, name and year.'});
   }
   findings.sort((a,b) => a.start - b.start);
-  return {snapshot: corpus.date, findings};
+  return findings.some(f=>f.jurisdiction && f.jurisdiction!=='UK') ?
+    {ukSnapshot:corpus.date, findings} : {snapshot:corpus.date, findings};
 }
