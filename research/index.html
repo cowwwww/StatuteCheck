@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When a statutory citation resolves to the wrong evidence · StatuteCheck</title>
+<meta name="description" content="A reproducible pilot on cross-state statutory references, Chinese legal quotations and 1,000 archived model answers.">
+<link rel="stylesheet" href="study.css"></head>
+<body><nav aria-label="Project"><a href="../">← StatuteCheck</a><a href="report.pdf">Download research PDF</a></nav>
+<main>
+<section class="sheet">
+<p class="kicker">StatuteCheck · Research report · 10 December 2026</p>
+<h1>When a statutory citation resolves to the wrong evidence</h1>
+<p class="dek">A cross-state comparison of Australian statutes and a quotation audit of Chinese legal text and archived model answers</p>
+<h2>Abstract</h2>
+<p>Finding a section number, recovering a quotation and establishing that a statute supports an answer are different evidentiary tasks. We tested the first two by altering one element of a citation at a time, then measured how often a browser verifier could reach a literal quotation decision on unedited model answers.</p>
+<p>Across six Australian states, 85 of 301 successful number lookups after a state substitution reached a different subject. All 85 involved South Australia. On 148 Chinese Civil Code inputs, matching text within a supplied article and quotation reproduced all reference labels. In free text, changing only the words that introduced the quote reduced coverage of the frozen verifier from 74/74 to 0/74. On 1,000 LawBench answers, that verifier produced a literal quotation decision on 10. The number of alerts substantially overstates how often the underlying words were checked.</p>
+<h3>Research questions</h3>
+<ol><li>When an Act shares its title and year across states, how often does retaining a section number preserve its subject?</li><li>How do document boundaries, near-verbatim edits and quotation introductions change the result of a literal-text check?</li><li>How often can that check issue a decision on unedited, externally generated answers?</li></ol>
+<h3 lang="zh-CN">中文摘要</h3>
+<p lang="zh-CN">在澳大利亚六州同名的诽谤法中，把一州条号搬到另一州，有 301 次仍能查到有效条号，其中 85 次对应了别的主题。中文实验则发现，即使引文和条号完全相同，仅改变引出原文的措辞，也会让旧版工具漏检。在 1,000 份已发表的模型作答中，旧版工具仅对 10 份给出了逐字引文判断。这三个分母分别衡量不同问题。</p>
+<p class="note">Pilot study and software artifact. The protocol, source editions, row-level outcomes and replication commands accompany the report. No independent legal adjudication was conducted.</p>
+</section>
+<section class="sheet">
+<p class="kicker">Australian state legislation</p><h2>One title, two defences under section 25</h2>
+<p>All six states enacted a <i>Defamation Act 2005</i>. We used the twelve active subjects in Part 4 Division 2 of the September 2023 model provisions, including the savings clause. The repealed clause 33 was excluded. A heading-based crosswalk assigns 68 of the 72 possible subject–state combinations. A blank means that the indexed division lacks a dedicated counterpart. All 68 mapped numbers resolved in their own state. Moving each to the other five states gave 340 directed comparisons. <a href="https://pcc.gov.au/uniform/2023/pcc-584-d05b.pdf">PCC model provisions</a></p>
+<figure><img src="results/transfer-matrix.svg" alt="Across all directed state pairs, only transfers to or from South Australia produced a wrong-subject active number. Cell values are published in the pair-level results."><figcaption>Figure 1. Each cell gives wrong-subject active hits / all active hits after moving the citation from the row state to the column state. Darker cells have a higher proportion. Same-state lookups are excluded. <a href="results/transfer.json">All 30 ordered pairs and 340 source-linked comparisons</a></figcaption></figure>
+<p><strong>216</strong> transfers preserved the subject, <strong>85</strong> reached another active section and <strong>39</strong> had no active indexed entry at that number. The conditional collision rate was 85/301 (28.24%). Removing South Australia left 0/216 collisions among active hits. Removing any other state left 32.08–35.05%.</p>
+<p class="callout">In NSW, section 25 is the defence of justification. In SA, section 25 addresses absolute privilege. The SA justification heading is at section 23. An existence check succeeds on both section 25 references. <a href="https://legislation.nsw.gov.au/view/whole/pdf/inforce/2025-12-05/act-2005-077#page=26">NSW Act</a> · <a href="https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/defamation-act-2005/current/2005.50.auth.pdf">SA Act</a></p>
+<p class="note">Editions differ. NSW 2025-12-05, Vic 2024-09-11, Qld 2026-09-30, Tas 2026-12-10, WA 2006-01-01 and SA 2025-12-15. These are comparisons of fixed texts. WA uses a historical compilation. The crosswalk measures dedicated heading correspondence and has one coding pass. This design cannot isolate temporal effects or establish equivalence of legal tests. <a href="data/defences.csv">Crosswalk</a></p>
+</section>
+<section class="sheet">
+<p class="kicker">Chinese Civil Code</p><h2>Testing the quotation boundary</h2>
+<p>The 16 statutory-guidance blocks in the Supreme People’s Court’s second collection of Civil Code implementation cases yielded 30 lead lines. Three repeated articles were excluded. We took the first sentence or introductory clause from each of the remaining 27 articles and confirmed its literal wording in two publications of the enactment, separate from the verifier’s indexed PDF. <a href="https://www.court.gov.cn/zixun/xiangqing/386521.html">Case collection</a> · <a href="https://www.court.gov.cn/zixun/xiangqing/233181.html">Court enactment text</a> · <a href="https://paper.people.com.cn/rmrbwap/html/2020-06/02/nw.D110000renmrb_20200602_1-15.htm">People’s Daily enactment text</a></p>
+<p>Each extract was paired with its correct article and a different real article in which the words were absent. A deterministic one-character edit adding or removing 不 produced 20 more negative examples. Seven extracts offered no eligible edit. Both reference publications had to agree. We rendered the 74 examples twice, changing only the introduction to the quotation. The 148 inputs share 27 article families.</p>
+<table><caption>Table 1. Controlled literal attribution, across both formats</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Decisions / 148</th><th scope="col">False accepts / 94</th><th scope="col">Supported found / 54</th></tr></thead>
+<tbody>
+<tr><td>Article number exists</td><td>148</td><td>94</td><td>54</td></tr>
+<tr><td>Exact span, anywhere in code</td><td>148</td><td>54</td><td>54</td></tr>
+<tr><td>In-article trigram, 0.60 / 0.80</td><td>148</td><td>40 / 40</td><td>54</td></tr>
+<tr><td>In-article trigram, 0.95</td><td>148</td><td>10</td><td>54</td></tr>
+<tr><td>Exact span, supplied fields</td><td>148</td><td>0</td><td>54</td></tr>
+<tr><td>Frozen verifier, raw input</td><td>74</td><td>0</td><td>27</td></tr>
+</tbody></table>
+<p>Structured methods receive the article and quotation fields. The verifier must find both in free text. Document-wide search accepted every misattributed authentic quotation. At threshold 0.80, trigram containment accepted all 40 edited inputs. Exact substring matching within the specified article recovers the literal criterion by construction when the source publications agree.</p>
+<p class="callout" lang="zh-CN">《民法典》第27条规定：“父母是未成年子女的监护人。”<br>《民法典》第27条的相关原文如下：“父母是未成年子女的监护人。”</p>
+<p>The frozen verifier decided every compact input correctly, and returned only “article located” for every discourse input. Its error rate among decisions was 0/74, with 27 supported and 47 unsupported inputs left undecided. Leaving out any one case block kept coverage at 50%, as each family had both formats. On the 74 common decisions, article-scoped exact and the verifier agreed throughout. The verifier alone was correct on 20 more inputs than trigram at 0.80. <a href="results/quotations.json">Predictions, pairwise counts and sensitivity results</a></p>
+</section>
+<section class="sheet">
+<p class="kicker">External evaluation · LawBench</p><h2>What the verifier reaches on unedited answers</h2>
+<p>We replayed the zero-shot GPT4 and GPT-3.5-turbo-0613 predictions released for LawBench task 3-2, scenario-based article prediction. Each model answered the same 500 prompts. Only its unmodified prediction was passed to the frozen verifier. The prompt asks for a legal provision, without requiring a direct quotation or the Civil Code. This is a test of reach on published model output. <a href="https://aclanthology.org/2024.emnlp-main.452/">Fei et al., EMNLP 2024</a> · <a href="https://github.com/open-compass/LawBench/tree/e30981bb3ff54c41571f222e0b23e92d27375388/predictions/zero_shot">Pinned upstream predictions</a></p>
+<table><caption>Table 2. Counts per 500 answers, frozen verifier</caption>
+<thead><tr><th scope="col">Outcome</th><th scope="col">GPT4</th><th scope="col">GPT-3.5</th></tr></thead>
+<tbody><tr><td>Any finding, including review prompts</td><td>499</td><td>499</td></tr>
+<tr><td>Any literal quotation decision</td><td>9</td><td>1</td></tr>
+<tr><td>Explicit Civil Code pair eligible for reference audit</td><td>5</td><td>0</td></tr>
+<tr><td>Eligible pairs with an automatic quotation decision</td><td>3</td><td>0</td></tr></tbody></table>
+<p>The independent extraction rule requires a named Civil Code, a numbered article and a nearby explicitly delimited quotation. Both reference publications agreed that none of the five eligible spans was present at the stated article. The checker flagged three text mismatches. For one further case it located the article and skipped the quotation. In the fifth, it flagged a missing article. Neither of the latter two met the quotation-decision endpoint. The 10 decisions in Table 2 include all supported laws. Only the five eligible pairs had the separate Civil Code reference check. <a href="results/lawbench.json">Record IDs, decisions and source digests</a></p>
+<p class="callout">GPT4 record 135 cites Civil Code article 1263. Both enactment copies end at article 1260. This is direct evidence of an absent article in the named code. Other disagreements require different evidence, such as the source edition or a lawyer’s assessment of applicability.</p>
+<h3>Exploratory reference comparison</h3>
+<p>We also compared explicit bracketed Act titles and article numbers to the answers supplied by LawBench, across all laws. We removed the national title prefix and normalised numerals. References without a single extractable pair were excluded. For GPT4, 3/205 matched both fields, 89 differed only in number and 113 differed in title. For GPT-3.5, the counts were 2/177, 64 and 111. On the 164 prompts eligible for both, both matched on two and both differed from the supplied reference on 162.</p>
+<p class="note">This secondary endpoint was specified after observing quotation coverage. Benchmark answers can use abbreviated or noisy titles and come from different legal editions. These counts measure agreement with their explicit strings. The remaining 295 and 323 answers, respectively, were unresolved under this rule. Five reference-checked pairs provide insufficient evidence for a real-world accuracy estimate.</p>
+</section>
+<section class="sheet last">
+<p class="kicker">Interpretation and replication</p><h2>What the evidence supports</h2>
+<p>Jurisdiction, article scope and quote attachment can each change the evidentiary meaning of a successful lookup. In this design, the Australian effect is concentrated in one state, the controlled Chinese format effect is deterministic, and the external answers reveal low verifier coverage. Reporting only success on resolved quotations obscures where a user still has to inspect the evidence.</p>
+<h3>Relation to earlier work</h3>
+<p>Dahl et al. studied factual legal hallucinations in responses about US cases. Magesh et al. evaluated hallucinations and responsiveness in legal research products. LawBench measures model performance on Chinese legal tasks. This pilot contributes a smaller, inspectable set of provision-level attribution tests with paired interventions, versioned primary texts and explicit abstentions. It does not establish a new model ranking. <a href="https://doi.org/10.1093/jla/laae003">Dahl et al., 2024</a> · <a href="https://arxiv.org/abs/2405.20362">Magesh et al., 2024</a> · <a href="https://aclanthology.org/2024.emnlp-main.452/">Fei et al., 2024</a></p>
+<h3>Threats to validity</h3>
+<p>The six states were selected for one common statutory title. Australian headings were mapped by the project, without independent legal review. China’s case collection is purposive. Duplicate formats, reused extracts and identical prompts create dependence. The two enactment publications share a legislative origin. They check transcription, with no independent semantic label. Strict text matching can reject a faithful paraphrase. The external sample covers two historical releases, one task and a limited set of indexed laws. No population confidence interval or causal comparison across legal systems is supported by these sampling designs.</p>
+<h3>What a confirmatory study would need</h3>
+<p>Predefine a sampling frame of legal questions and a target legislative date. Reserve entire statutes, question families and jurisdictions for final evaluation. Have two legally trained reviewers independently label existence, edition, literal attribution and support for the legal conclusion, blinded to the tool and each other. Adjudicate disagreements and publish agreement by label. Estimate sample size from desired precision and the pilot rate of evaluable answers. Compare methods on identical prompts, bootstrap by question family and report uncertainty for coverage as well as error. A blinded, timed comparison with and without assistance would test whether the tool helps reviewers find errors.</p>
+<h3>Availability and software change</h3>
+<p>The checked release is <code>65cf101</code>. The study protocol and acquisition amendment precede their respective aggregate analyses in Git history. The external audit and its secondary endpoint were added later. AI assistance was used to implement the analyses, check source text and draft this report. The protocol is versioned in the repository without formal preregistration. After scoring, the live parser was updated to recognise additional explicit quotation introductions. The 148 fixtures serve as regression evidence for that change. Independent validation of the change remains open.</p>
+<p class="links"><a href="https://github.com/cowwwww/StatuteCheck/tree/main/research">Code and data</a><a href="https://github.com/cowwwww/StatuteCheck/blob/main/research/protocol.rst">Protocol and amendments</a><a href="https://github.com/cowwwww/StatuteCheck/blob/main/research/replication.rst">Replication commands</a></p>
+</section>
+<section class="explore" aria-labelledby="inspect"><h2 id="inspect">Inspect a state transfer</h2>
+<p>Choose a source provision and a destination to compare their headings and open the official editions.</p>
+<div class="controls"><label>From<select id="from"></select></label><label>Subject<select id="topic"></select></label><label>To<select id="to"></select></label></div>
+<p id="comparison" aria-live="polite">Loading recorded comparisons…</p><div id="evidence" class="links"></div>
+</section></main><script type="module" src="explorer.mjs"></script></body></html>

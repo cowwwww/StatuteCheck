@@ -37,6 +37,9 @@ function articleNumber(raw) {
 const numeric = '[0-9０-９零〇一二三四五六七八九十百千]+';
 const article = new RegExp('第\\s*('+numeric+')\\s*条','gu');
 const subref = new RegExp('^\\s*(?:之'+numeric+'|(?:第\\s*'+numeric+'\\s*[款项目])+|[、至到—–-]\\s*第?'+numeric+'条?)');
+// Keep attribution local. Only explicit quotation introductions may connect
+// an article to quoted text. A new sentence or a speaker breaks the link.
+const directQuote = /^\s*(?:(?:的\s*)?(?:规定|表述|原文)|指出|明确|载明|(?:的\s*)?(?:相关)?(?:条文|原文)(?:如下|为))?\s*[：:，,]?\s*(?:“([^”\n]+)”|「([^」\n]+)」|"([^"\n]+)")/u;
 const compact = s => s.normalize('NFKC').replace(/\s+/gu,'');
 export function chineseFindings(input, acts) {
   const findings=[];
@@ -67,7 +70,7 @@ export function chineseFindings(input, acts) {
     if(!entry){ row.status='missing';row.detail='本版本的条文索引中没有这个条号。';continue; }
     row.source=act.base+(entry.anchor||'');
     const lines=entry.blocks[''];
-    const quoted=input.slice(end).match(/^\s*(?:规定|指出|明确|载明)?\s*[：:，,]?\s*(?:“([^”\n]+)”|「([^」\n]+)」|"([^"\n]+)")/u);
+    const quoted=input.slice(end).match(directQuote);
     row.quote=quoted ? quoted[1]||quoted[2]||quoted[3] : null;
     const hit=row.quote && lines.find(line=>compact(line).includes(compact(row.quote)));
     row.excerpt=(hit||lines[0]).slice(0,900);

@@ -1,0 +1,1797 @@
+{
+  "source": "https://www.court.gov.cn/zixun/xiangqing/386521.html",
+  "reference": [
+    "https://www.court.gov.cn/zixun/xiangqing/233181.html",
+    "https://paper.people.com.cn/rmrbwap/html/2020-06/02/nw.D110000renmrb_20200602_1-15.htm"
+  ],
+  "sourceSHA256": "22897a9b5327af32e581d303084f4637fd2a449549cb415b76b15c09ef634f1d",
+  "referenceSHA256": [
+    "16fb30a132114600f32059367dae0d6dd274519aa154126eae0ef9600cf4074e",
+    "b6d34526fa2e0afa592a453f3a89f9b223f18f1e519dd93480c65719495c058e"
+  ],
+  "blocks": 16,
+  "excluded": [
+    [
+      9,
+      110,
+      "duplicate article"
+    ],
+    [
+      12,
+      1043,
+      "duplicate article"
+    ],
+    [
+      15,
+      179,
+      "duplicate article"
+    ]
+  ],
+  "retained": [
+    {
+      "article": 27,
+      "case": 1,
+      "quote": "父母是未成年子女的监护人。"
+    },
+    {
+      "article": 36,
+      "case": 1,
+      "quote": "监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人："
+    },
+    {
+      "article": 183,
+      "case": 2,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。"
+    },
+    {
+      "article": 185,
+      "case": 3,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。"
+    },
+    {
+      "article": 322,
+      "case": 4,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。"
+    },
+    {
+      "article": 3,
+      "case": 5,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。"
+    },
+    {
+      "article": 8,
+      "case": 5,
+      "quote": "民事主体从事民事活动，不得违反法律，不得违背公序良俗。"
+    },
+    {
+      "article": 552,
+      "case": 6,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。"
+    },
+    {
+      "article": 7,
+      "case": 7,
+      "quote": "民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。"
+    },
+    {
+      "article": 533,
+      "case": 7,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。"
+    },
+    {
+      "article": 580,
+      "case": 7,
+      "quote": "当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外："
+    },
+    {
+      "article": 110,
+      "case": 8,
+      "quote": "自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。"
+    },
+    {
+      "article": 179,
+      "case": 8,
+      "quote": "承担民事责任的方式主要有："
+    },
+    {
+      "article": 1024,
+      "case": 8,
+      "quote": "民事主体享有名誉权。"
+    },
+    {
+      "article": 1032,
+      "case": 9,
+      "quote": "自然人享有隐私权。"
+    },
+    {
+      "article": 1033,
+      "case": 9,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为："
+    },
+    {
+      "article": 1053,
+      "case": 10,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。"
+    },
+    {
+      "article": 10,
+      "case": 11,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。"
+    },
+    {
+      "article": 1043,
+      "case": 11,
+      "quote": "家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。"
+    },
+    {
+      "article": 1045,
+      "case": 12,
+      "quote": "亲属包括配偶、血亲和姻亲。"
+    },
+    {
+      "article": 1127,
+      "case": 12,
+      "quote": "遗产按照下列顺序继承："
+    },
+    {
+      "article": 1130,
+      "case": 12,
+      "quote": "同一顺序继承人继承遗产的份额，一般应当均等。"
+    },
+    {
+      "article": 1136,
+      "case": 13,
+      "quote": "打印遗嘱应当有两个以上见证人在场见证。"
+    },
+    {
+      "article": 1165,
+      "case": 14,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。"
+    },
+    {
+      "article": 1173,
+      "case": 14,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。"
+    },
+    {
+      "article": 1168,
+      "case": 15,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。"
+    },
+    {
+      "article": 1234,
+      "case": 16,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "27-original-compact",
+      "case": 1,
+      "origin": 27,
+      "article": 27,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "父母是未成年子女的监护人。",
+      "input": "《民法典》第27条规定：“父母是未成年子女的监护人。”"
+    },
+    {
+      "id": "27-original-discourse",
+      "case": 1,
+      "origin": 27,
+      "article": 27,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "父母是未成年子女的监护人。",
+      "input": "《民法典》第27条的相关原文如下：“父母是未成年子女的监护人。”"
+    },
+    {
+      "id": "27-wrong-article-compact",
+      "case": 1,
+      "origin": 27,
+      "article": 36,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "父母是未成年子女的监护人。",
+      "input": "《民法典》第36条规定：“父母是未成年子女的监护人。”"
+    },
+    {
+      "id": "27-wrong-article-discourse",
+      "case": 1,
+      "origin": 27,
+      "article": 36,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "父母是未成年子女的监护人。",
+      "input": "《民法典》第36条的相关原文如下：“父母是未成年子女的监护人。”"
+    },
+    {
+      "id": "36-original-compact",
+      "case": 1,
+      "origin": 36,
+      "article": 36,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：",
+      "input": "《民法典》第36条规定：“监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：”"
+    },
+    {
+      "id": "36-original-discourse",
+      "case": 1,
+      "origin": 36,
+      "article": 36,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：",
+      "input": "《民法典》第36条的相关原文如下：“监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：”"
+    },
+    {
+      "id": "36-wrong-article-compact",
+      "case": 1,
+      "origin": 36,
+      "article": 183,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：",
+      "input": "《民法典》第183条规定：“监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：”"
+    },
+    {
+      "id": "36-wrong-article-discourse",
+      "case": 1,
+      "origin": 36,
+      "article": 183,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：",
+      "input": "《民法典》第183条的相关原文如下：“监护人有下列情形之一的，人民法院根据有关个人或者组织的申请，撤销其监护人资格，安排必要的临时监护措施，并按照最有利于被监护人的原则依法指定监护人：”"
+    },
+    {
+      "id": "183-original-compact",
+      "case": 2,
+      "origin": 183,
+      "article": 183,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。",
+      "input": "《民法典》第183条规定：“因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。”"
+    },
+    {
+      "id": "183-original-discourse",
+      "case": 2,
+      "origin": 183,
+      "article": 183,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。",
+      "input": "《民法典》第183条的相关原文如下：“因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。”"
+    },
+    {
+      "id": "183-wrong-article-compact",
+      "case": 2,
+      "origin": 183,
+      "article": 185,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。",
+      "input": "《民法典》第185条规定：“因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。”"
+    },
+    {
+      "id": "183-wrong-article-discourse",
+      "case": 2,
+      "origin": 183,
+      "article": 185,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。",
+      "input": "《民法典》第185条的相关原文如下：“因保护他人民事权益使自己受到损害的，由侵权人承担民事责任，受益人可以给予适当补偿。”"
+    },
+    {
+      "id": "183-one-character-edit-compact",
+      "case": 2,
+      "origin": 183,
+      "article": 183,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人不承担民事责任，受益人可以给予适当补偿。",
+      "input": "《民法典》第183条规定：“因保护他人民事权益使自己受到损害的，由侵权人不承担民事责任，受益人可以给予适当补偿。”"
+    },
+    {
+      "id": "183-one-character-edit-discourse",
+      "case": 2,
+      "origin": 183,
+      "article": 183,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "因保护他人民事权益使自己受到损害的，由侵权人不承担民事责任，受益人可以给予适当补偿。",
+      "input": "《民法典》第183条的相关原文如下：“因保护他人民事权益使自己受到损害的，由侵权人不承担民事责任，受益人可以给予适当补偿。”"
+    },
+    {
+      "id": "185-original-compact",
+      "case": 3,
+      "origin": 185,
+      "article": 185,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。",
+      "input": "《民法典》第185条规定：“侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。”"
+    },
+    {
+      "id": "185-original-discourse",
+      "case": 3,
+      "origin": 185,
+      "article": 185,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。",
+      "input": "《民法典》第185条的相关原文如下：“侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。”"
+    },
+    {
+      "id": "185-wrong-article-compact",
+      "case": 3,
+      "origin": 185,
+      "article": 322,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。",
+      "input": "《民法典》第322条规定：“侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。”"
+    },
+    {
+      "id": "185-wrong-article-discourse",
+      "case": 3,
+      "origin": 185,
+      "article": 322,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。",
+      "input": "《民法典》第322条的相关原文如下：“侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，应当承担民事责任。”"
+    },
+    {
+      "id": "185-one-character-edit-compact",
+      "case": 3,
+      "origin": 185,
+      "article": 185,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，不应当承担民事责任。",
+      "input": "《民法典》第185条规定：“侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，不应当承担民事责任。”"
+    },
+    {
+      "id": "185-one-character-edit-discourse",
+      "case": 3,
+      "origin": 185,
+      "article": 185,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，不应当承担民事责任。",
+      "input": "《民法典》第185条的相关原文如下：“侵害英雄烈士等的姓名、肖像、名誉、荣誉，损害社会公共利益的，不应当承担民事责任。”"
+    },
+    {
+      "id": "322-original-compact",
+      "case": 4,
+      "origin": 322,
+      "article": 322,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。",
+      "input": "《民法典》第322条规定：“因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。”"
+    },
+    {
+      "id": "322-original-discourse",
+      "case": 4,
+      "origin": 322,
+      "article": 322,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。",
+      "input": "《民法典》第322条的相关原文如下：“因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。”"
+    },
+    {
+      "id": "322-wrong-article-compact",
+      "case": 4,
+      "origin": 322,
+      "article": 3,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。",
+      "input": "《民法典》第3条规定：“因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。”"
+    },
+    {
+      "id": "322-wrong-article-discourse",
+      "case": 4,
+      "origin": 322,
+      "article": 3,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。",
+      "input": "《民法典》第3条的相关原文如下：“因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定不明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。”"
+    },
+    {
+      "id": "322-one-character-edit-compact",
+      "case": 4,
+      "origin": 322,
+      "article": 322,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。",
+      "input": "《民法典》第322条规定：“因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。”"
+    },
+    {
+      "id": "322-one-character-edit-discourse",
+      "case": 4,
+      "origin": 322,
+      "article": 322,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。",
+      "input": "《民法典》第322条的相关原文如下：“因加工、附合、混合而产生的物的归属，有约定的，按照约定；没有约定或者约定明确的，依照法律规定；法律没有规定的，按照充分发挥物的效用以及保护无过错当事人的原则确定。”"
+    },
+    {
+      "id": "3-original-compact",
+      "case": 5,
+      "origin": 3,
+      "article": 3,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。",
+      "input": "《民法典》第3条规定：“民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。”"
+    },
+    {
+      "id": "3-original-discourse",
+      "case": 5,
+      "origin": 3,
+      "article": 3,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。",
+      "input": "《民法典》第3条的相关原文如下：“民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。”"
+    },
+    {
+      "id": "3-wrong-article-compact",
+      "case": 5,
+      "origin": 3,
+      "article": 8,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。",
+      "input": "《民法典》第8条规定：“民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。”"
+    },
+    {
+      "id": "3-wrong-article-discourse",
+      "case": 5,
+      "origin": 3,
+      "article": 8,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。",
+      "input": "《民法典》第8条的相关原文如下：“民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人不得侵犯。”"
+    },
+    {
+      "id": "3-one-character-edit-compact",
+      "case": 5,
+      "origin": 3,
+      "article": 3,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人得侵犯。",
+      "input": "《民法典》第3条规定：“民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人得侵犯。”"
+    },
+    {
+      "id": "3-one-character-edit-discourse",
+      "case": 5,
+      "origin": 3,
+      "article": 3,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人得侵犯。",
+      "input": "《民法典》第3条的相关原文如下：“民事主体的人身权利、财产权利以及其他合法权益受法律保护，任何组织或者个人得侵犯。”"
+    },
+    {
+      "id": "8-original-compact",
+      "case": 5,
+      "origin": 8,
+      "article": 8,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体从事民事活动，不得违反法律，不得违背公序良俗。",
+      "input": "《民法典》第8条规定：“民事主体从事民事活动，不得违反法律，不得违背公序良俗。”"
+    },
+    {
+      "id": "8-original-discourse",
+      "case": 5,
+      "origin": 8,
+      "article": 8,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体从事民事活动，不得违反法律，不得违背公序良俗。",
+      "input": "《民法典》第8条的相关原文如下：“民事主体从事民事活动，不得违反法律，不得违背公序良俗。”"
+    },
+    {
+      "id": "8-wrong-article-compact",
+      "case": 5,
+      "origin": 8,
+      "article": 552,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体从事民事活动，不得违反法律，不得违背公序良俗。",
+      "input": "《民法典》第552条规定：“民事主体从事民事活动，不得违反法律，不得违背公序良俗。”"
+    },
+    {
+      "id": "8-wrong-article-discourse",
+      "case": 5,
+      "origin": 8,
+      "article": 552,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体从事民事活动，不得违反法律，不得违背公序良俗。",
+      "input": "《民法典》第552条的相关原文如下：“民事主体从事民事活动，不得违反法律，不得违背公序良俗。”"
+    },
+    {
+      "id": "8-one-character-edit-compact",
+      "case": 5,
+      "origin": 8,
+      "article": 8,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "民事主体从事民事活动，得违反法律，不得违背公序良俗。",
+      "input": "《民法典》第8条规定：“民事主体从事民事活动，得违反法律，不得违背公序良俗。”"
+    },
+    {
+      "id": "8-one-character-edit-discourse",
+      "case": 5,
+      "origin": 8,
+      "article": 8,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "民事主体从事民事活动，得违反法律，不得违背公序良俗。",
+      "input": "《民法典》第8条的相关原文如下：“民事主体从事民事活动，得违反法律，不得违背公序良俗。”"
+    },
+    {
+      "id": "552-original-compact",
+      "case": 6,
+      "origin": 552,
+      "article": 552,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。",
+      "input": "《民法典》第552条规定：“第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。”"
+    },
+    {
+      "id": "552-original-discourse",
+      "case": 6,
+      "origin": 552,
+      "article": 552,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。",
+      "input": "《民法典》第552条的相关原文如下：“第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。”"
+    },
+    {
+      "id": "552-wrong-article-compact",
+      "case": 6,
+      "origin": 552,
+      "article": 7,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。",
+      "input": "《民法典》第7条规定：“第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。”"
+    },
+    {
+      "id": "552-wrong-article-discourse",
+      "case": 6,
+      "origin": 552,
+      "article": 7,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。",
+      "input": "《民法典》第7条的相关原文如下：“第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。”"
+    },
+    {
+      "id": "552-one-character-edit-compact",
+      "case": 6,
+      "origin": 552,
+      "article": 552,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人不可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。",
+      "input": "《民法典》第552条规定：“第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人不可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。”"
+    },
+    {
+      "id": "552-one-character-edit-discourse",
+      "case": 6,
+      "origin": 552,
+      "article": 552,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人不可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。",
+      "input": "《民法典》第552条的相关原文如下：“第三人与债务人约定加入债务并通知债权人，或者第三人向债权人表示愿意加入债务，债权人未在合理期限内明确拒绝的，债权人不可以请求第三人在其愿意承担的债务范围内和债务人承担连带债务。”"
+    },
+    {
+      "id": "7-original-compact",
+      "case": 7,
+      "origin": 7,
+      "article": 7,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。",
+      "input": "《民法典》第7条规定：“民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。”"
+    },
+    {
+      "id": "7-original-discourse",
+      "case": 7,
+      "origin": 7,
+      "article": 7,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。",
+      "input": "《民法典》第7条的相关原文如下：“民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。”"
+    },
+    {
+      "id": "7-wrong-article-compact",
+      "case": 7,
+      "origin": 7,
+      "article": 533,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。",
+      "input": "《民法典》第533条规定：“民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。”"
+    },
+    {
+      "id": "7-wrong-article-discourse",
+      "case": 7,
+      "origin": 7,
+      "article": 533,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。",
+      "input": "《民法典》第533条的相关原文如下：“民事主体从事民事活动，应当遵循诚信原则，秉持诚实，恪守承诺。”"
+    },
+    {
+      "id": "7-one-character-edit-compact",
+      "case": 7,
+      "origin": 7,
+      "article": 7,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "民事主体从事民事活动，不应当遵循诚信原则，秉持诚实，恪守承诺。",
+      "input": "《民法典》第7条规定：“民事主体从事民事活动，不应当遵循诚信原则，秉持诚实，恪守承诺。”"
+    },
+    {
+      "id": "7-one-character-edit-discourse",
+      "case": 7,
+      "origin": 7,
+      "article": 7,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "民事主体从事民事活动，不应当遵循诚信原则，秉持诚实，恪守承诺。",
+      "input": "《民法典》第7条的相关原文如下：“民事主体从事民事活动，不应当遵循诚信原则，秉持诚实，恪守承诺。”"
+    },
+    {
+      "id": "533-original-compact",
+      "case": 7,
+      "origin": 533,
+      "article": 533,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。",
+      "input": "《民法典》第533条规定：“合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。”"
+    },
+    {
+      "id": "533-original-discourse",
+      "case": 7,
+      "origin": 533,
+      "article": 533,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。",
+      "input": "《民法典》第533条的相关原文如下：“合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。”"
+    },
+    {
+      "id": "533-wrong-article-compact",
+      "case": 7,
+      "origin": 533,
+      "article": 580,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。",
+      "input": "《民法典》第580条规定：“合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。”"
+    },
+    {
+      "id": "533-wrong-article-discourse",
+      "case": 7,
+      "origin": 533,
+      "article": 580,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。",
+      "input": "《民法典》第580条的相关原文如下：“合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、不属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。”"
+    },
+    {
+      "id": "533-one-character-edit-compact",
+      "case": 7,
+      "origin": 533,
+      "article": 533,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。",
+      "input": "《民法典》第533条规定：“合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。”"
+    },
+    {
+      "id": "533-one-character-edit-discourse",
+      "case": 7,
+      "origin": 533,
+      "article": 533,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。",
+      "input": "《民法典》第533条的相关原文如下：“合同成立后，合同的基础条件发生了当事人在订立合同时无法预见的、属于商业风险的重大变化，继续履行合同对于当事人一方明显不公平的，受不利影响的当事人可以与对方重新协商；在合理期限内协商不成的，当事人可以请求人民法院或者仲裁机构变更或者解除合同。”"
+    },
+    {
+      "id": "580-original-compact",
+      "case": 7,
+      "origin": 580,
+      "article": 580,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：",
+      "input": "《民法典》第580条规定：“当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：”"
+    },
+    {
+      "id": "580-original-discourse",
+      "case": 7,
+      "origin": 580,
+      "article": 580,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：",
+      "input": "《民法典》第580条的相关原文如下：“当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：”"
+    },
+    {
+      "id": "580-wrong-article-compact",
+      "case": 7,
+      "origin": 580,
+      "article": 110,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：",
+      "input": "《民法典》第110条规定：“当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：”"
+    },
+    {
+      "id": "580-wrong-article-discourse",
+      "case": 7,
+      "origin": 580,
+      "article": 110,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：",
+      "input": "《民法典》第110条的相关原文如下：“当事人一方不履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：”"
+    },
+    {
+      "id": "580-one-character-edit-compact",
+      "case": 7,
+      "origin": 580,
+      "article": 580,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "当事人一方履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：",
+      "input": "《民法典》第580条规定：“当事人一方履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：”"
+    },
+    {
+      "id": "580-one-character-edit-discourse",
+      "case": 7,
+      "origin": 580,
+      "article": 580,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "当事人一方履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：",
+      "input": "《民法典》第580条的相关原文如下：“当事人一方履行非金钱债务或者履行非金钱债务不符合约定的，对方可以请求履行，但是有下列情形之一的除外：”"
+    },
+    {
+      "id": "110-original-compact",
+      "case": 8,
+      "origin": 110,
+      "article": 110,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。",
+      "input": "《民法典》第110条规定：“自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。”"
+    },
+    {
+      "id": "110-original-discourse",
+      "case": 8,
+      "origin": 110,
+      "article": 110,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。",
+      "input": "《民法典》第110条的相关原文如下：“自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。”"
+    },
+    {
+      "id": "110-wrong-article-compact",
+      "case": 8,
+      "origin": 110,
+      "article": 179,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。",
+      "input": "《民法典》第179条规定：“自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。”"
+    },
+    {
+      "id": "110-wrong-article-discourse",
+      "case": 8,
+      "origin": 110,
+      "article": 179,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。",
+      "input": "《民法典》第179条的相关原文如下：“自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、婚姻自主权等权利。”"
+    },
+    {
+      "id": "179-original-compact",
+      "case": 8,
+      "origin": 179,
+      "article": 179,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "承担民事责任的方式主要有：",
+      "input": "《民法典》第179条规定：“承担民事责任的方式主要有：”"
+    },
+    {
+      "id": "179-original-discourse",
+      "case": 8,
+      "origin": 179,
+      "article": 179,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "承担民事责任的方式主要有：",
+      "input": "《民法典》第179条的相关原文如下：“承担民事责任的方式主要有：”"
+    },
+    {
+      "id": "179-wrong-article-compact",
+      "case": 8,
+      "origin": 179,
+      "article": 1024,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "承担民事责任的方式主要有：",
+      "input": "《民法典》第1024条规定：“承担民事责任的方式主要有：”"
+    },
+    {
+      "id": "179-wrong-article-discourse",
+      "case": 8,
+      "origin": 179,
+      "article": 1024,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "承担民事责任的方式主要有：",
+      "input": "《民法典》第1024条的相关原文如下：“承担民事责任的方式主要有：”"
+    },
+    {
+      "id": "179-one-character-edit-compact",
+      "case": 8,
+      "origin": 179,
+      "article": 179,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "不承担民事责任的方式主要有：",
+      "input": "《民法典》第179条规定：“不承担民事责任的方式主要有：”"
+    },
+    {
+      "id": "179-one-character-edit-discourse",
+      "case": 8,
+      "origin": 179,
+      "article": 179,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "不承担民事责任的方式主要有：",
+      "input": "《民法典》第179条的相关原文如下：“不承担民事责任的方式主要有：”"
+    },
+    {
+      "id": "1024-original-compact",
+      "case": 8,
+      "origin": 1024,
+      "article": 1024,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体享有名誉权。",
+      "input": "《民法典》第1024条规定：“民事主体享有名誉权。”"
+    },
+    {
+      "id": "1024-original-discourse",
+      "case": 8,
+      "origin": 1024,
+      "article": 1024,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "民事主体享有名誉权。",
+      "input": "《民法典》第1024条的相关原文如下：“民事主体享有名誉权。”"
+    },
+    {
+      "id": "1024-wrong-article-compact",
+      "case": 8,
+      "origin": 1024,
+      "article": 1032,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体享有名誉权。",
+      "input": "《民法典》第1032条规定：“民事主体享有名誉权。”"
+    },
+    {
+      "id": "1024-wrong-article-discourse",
+      "case": 8,
+      "origin": 1024,
+      "article": 1032,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "民事主体享有名誉权。",
+      "input": "《民法典》第1032条的相关原文如下：“民事主体享有名誉权。”"
+    },
+    {
+      "id": "1032-original-compact",
+      "case": 9,
+      "origin": 1032,
+      "article": 1032,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "自然人享有隐私权。",
+      "input": "《民法典》第1032条规定：“自然人享有隐私权。”"
+    },
+    {
+      "id": "1032-original-discourse",
+      "case": 9,
+      "origin": 1032,
+      "article": 1032,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "自然人享有隐私权。",
+      "input": "《民法典》第1032条的相关原文如下：“自然人享有隐私权。”"
+    },
+    {
+      "id": "1032-wrong-article-compact",
+      "case": 9,
+      "origin": 1032,
+      "article": 1033,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "自然人享有隐私权。",
+      "input": "《民法典》第1033条规定：“自然人享有隐私权。”"
+    },
+    {
+      "id": "1032-wrong-article-discourse",
+      "case": 9,
+      "origin": 1032,
+      "article": 1033,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "自然人享有隐私权。",
+      "input": "《民法典》第1033条的相关原文如下：“自然人享有隐私权。”"
+    },
+    {
+      "id": "1033-original-compact",
+      "case": 9,
+      "origin": 1033,
+      "article": 1033,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：",
+      "input": "《民法典》第1033条规定：“除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：”"
+    },
+    {
+      "id": "1033-original-discourse",
+      "case": 9,
+      "origin": 1033,
+      "article": 1033,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：",
+      "input": "《民法典》第1033条的相关原文如下：“除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：”"
+    },
+    {
+      "id": "1033-wrong-article-compact",
+      "case": 9,
+      "origin": 1033,
+      "article": 1053,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：",
+      "input": "《民法典》第1053条规定：“除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：”"
+    },
+    {
+      "id": "1033-wrong-article-discourse",
+      "case": 9,
+      "origin": 1033,
+      "article": 1053,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：",
+      "input": "《民法典》第1053条的相关原文如下：“除法律另有规定或者权利人明确同意外，任何组织或者个人不得实施下列行为：”"
+    },
+    {
+      "id": "1033-one-character-edit-compact",
+      "case": 9,
+      "origin": 1033,
+      "article": 1033,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人得实施下列行为：",
+      "input": "《民法典》第1033条规定：“除法律另有规定或者权利人明确同意外，任何组织或者个人得实施下列行为：”"
+    },
+    {
+      "id": "1033-one-character-edit-discourse",
+      "case": 9,
+      "origin": 1033,
+      "article": 1033,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "除法律另有规定或者权利人明确同意外，任何组织或者个人得实施下列行为：",
+      "input": "《民法典》第1033条的相关原文如下：“除法律另有规定或者权利人明确同意外，任何组织或者个人得实施下列行为：”"
+    },
+    {
+      "id": "1053-original-compact",
+      "case": 10,
+      "origin": 1053,
+      "article": 1053,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。",
+      "input": "《民法典》第1053条规定：“一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。”"
+    },
+    {
+      "id": "1053-original-discourse",
+      "case": 10,
+      "origin": 1053,
+      "article": 1053,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。",
+      "input": "《民法典》第1053条的相关原文如下：“一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。”"
+    },
+    {
+      "id": "1053-wrong-article-compact",
+      "case": 10,
+      "origin": 1053,
+      "article": 10,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。",
+      "input": "《民法典》第10条规定：“一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。”"
+    },
+    {
+      "id": "1053-wrong-article-discourse",
+      "case": 10,
+      "origin": 1053,
+      "article": 10,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。",
+      "input": "《民法典》第10条的相关原文如下：“一方患有重大疾病的，应当在结婚登记前如实告知另一方；不如实告知的，另一方可以向人民法院请求撤销婚姻。”"
+    },
+    {
+      "id": "1053-one-character-edit-compact",
+      "case": 10,
+      "origin": 1053,
+      "article": 1053,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；如实告知的，另一方可以向人民法院请求撤销婚姻。",
+      "input": "《民法典》第1053条规定：“一方患有重大疾病的，应当在结婚登记前如实告知另一方；如实告知的，另一方可以向人民法院请求撤销婚姻。”"
+    },
+    {
+      "id": "1053-one-character-edit-discourse",
+      "case": 10,
+      "origin": 1053,
+      "article": 1053,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "一方患有重大疾病的，应当在结婚登记前如实告知另一方；如实告知的，另一方可以向人民法院请求撤销婚姻。",
+      "input": "《民法典》第1053条的相关原文如下：“一方患有重大疾病的，应当在结婚登记前如实告知另一方；如实告知的，另一方可以向人民法院请求撤销婚姻。”"
+    },
+    {
+      "id": "10-original-compact",
+      "case": 11,
+      "origin": 10,
+      "article": 10,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。",
+      "input": "《民法典》第10条规定：“处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。”"
+    },
+    {
+      "id": "10-original-discourse",
+      "case": 11,
+      "origin": 10,
+      "article": 10,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。",
+      "input": "《民法典》第10条的相关原文如下：“处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。”"
+    },
+    {
+      "id": "10-wrong-article-compact",
+      "case": 11,
+      "origin": 10,
+      "article": 1043,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。",
+      "input": "《民法典》第1043条规定：“处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。”"
+    },
+    {
+      "id": "10-wrong-article-discourse",
+      "case": 11,
+      "origin": 10,
+      "article": 1043,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。",
+      "input": "《民法典》第1043条的相关原文如下：“处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是不得违背公序良俗。”"
+    },
+    {
+      "id": "10-one-character-edit-compact",
+      "case": 11,
+      "origin": 10,
+      "article": 10,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是得违背公序良俗。",
+      "input": "《民法典》第10条规定：“处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是得违背公序良俗。”"
+    },
+    {
+      "id": "10-one-character-edit-discourse",
+      "case": 11,
+      "origin": 10,
+      "article": 10,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是得违背公序良俗。",
+      "input": "《民法典》第10条的相关原文如下：“处理民事纠纷，应当依照法律；法律没有规定的，可以适用习惯，但是得违背公序良俗。”"
+    },
+    {
+      "id": "1043-original-compact",
+      "case": 11,
+      "origin": 1043,
+      "article": 1043,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。",
+      "input": "《民法典》第1043条规定：“家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。”"
+    },
+    {
+      "id": "1043-original-discourse",
+      "case": 11,
+      "origin": 1043,
+      "article": 1043,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。",
+      "input": "《民法典》第1043条的相关原文如下：“家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。”"
+    },
+    {
+      "id": "1043-wrong-article-compact",
+      "case": 11,
+      "origin": 1043,
+      "article": 1045,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。",
+      "input": "《民法典》第1045条规定：“家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。”"
+    },
+    {
+      "id": "1043-wrong-article-discourse",
+      "case": 11,
+      "origin": 1043,
+      "article": 1045,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。",
+      "input": "《民法典》第1045条的相关原文如下：“家庭应当树立优良家风，弘扬家庭美德，重视家庭文明建设。”"
+    },
+    {
+      "id": "1043-one-character-edit-compact",
+      "case": 11,
+      "origin": 1043,
+      "article": 1043,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "家庭不应当树立优良家风，弘扬家庭美德，重视家庭文明建设。",
+      "input": "《民法典》第1043条规定：“家庭不应当树立优良家风，弘扬家庭美德，重视家庭文明建设。”"
+    },
+    {
+      "id": "1043-one-character-edit-discourse",
+      "case": 11,
+      "origin": 1043,
+      "article": 1043,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "家庭不应当树立优良家风，弘扬家庭美德，重视家庭文明建设。",
+      "input": "《民法典》第1043条的相关原文如下：“家庭不应当树立优良家风，弘扬家庭美德，重视家庭文明建设。”"
+    },
+    {
+      "id": "1045-original-compact",
+      "case": 12,
+      "origin": 1045,
+      "article": 1045,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "亲属包括配偶、血亲和姻亲。",
+      "input": "《民法典》第1045条规定：“亲属包括配偶、血亲和姻亲。”"
+    },
+    {
+      "id": "1045-original-discourse",
+      "case": 12,
+      "origin": 1045,
+      "article": 1045,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "亲属包括配偶、血亲和姻亲。",
+      "input": "《民法典》第1045条的相关原文如下：“亲属包括配偶、血亲和姻亲。”"
+    },
+    {
+      "id": "1045-wrong-article-compact",
+      "case": 12,
+      "origin": 1045,
+      "article": 1127,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "亲属包括配偶、血亲和姻亲。",
+      "input": "《民法典》第1127条规定：“亲属包括配偶、血亲和姻亲。”"
+    },
+    {
+      "id": "1045-wrong-article-discourse",
+      "case": 12,
+      "origin": 1045,
+      "article": 1127,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "亲属包括配偶、血亲和姻亲。",
+      "input": "《民法典》第1127条的相关原文如下：“亲属包括配偶、血亲和姻亲。”"
+    },
+    {
+      "id": "1127-original-compact",
+      "case": 12,
+      "origin": 1127,
+      "article": 1127,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "遗产按照下列顺序继承：",
+      "input": "《民法典》第1127条规定：“遗产按照下列顺序继承：”"
+    },
+    {
+      "id": "1127-original-discourse",
+      "case": 12,
+      "origin": 1127,
+      "article": 1127,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "遗产按照下列顺序继承：",
+      "input": "《民法典》第1127条的相关原文如下：“遗产按照下列顺序继承：”"
+    },
+    {
+      "id": "1127-wrong-article-compact",
+      "case": 12,
+      "origin": 1127,
+      "article": 1130,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "遗产按照下列顺序继承：",
+      "input": "《民法典》第1130条规定：“遗产按照下列顺序继承：”"
+    },
+    {
+      "id": "1127-wrong-article-discourse",
+      "case": 12,
+      "origin": 1127,
+      "article": 1130,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "遗产按照下列顺序继承：",
+      "input": "《民法典》第1130条的相关原文如下：“遗产按照下列顺序继承：”"
+    },
+    {
+      "id": "1130-original-compact",
+      "case": 12,
+      "origin": 1130,
+      "article": 1130,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "同一顺序继承人继承遗产的份额，一般应当均等。",
+      "input": "《民法典》第1130条规定：“同一顺序继承人继承遗产的份额，一般应当均等。”"
+    },
+    {
+      "id": "1130-original-discourse",
+      "case": 12,
+      "origin": 1130,
+      "article": 1130,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "同一顺序继承人继承遗产的份额，一般应当均等。",
+      "input": "《民法典》第1130条的相关原文如下：“同一顺序继承人继承遗产的份额，一般应当均等。”"
+    },
+    {
+      "id": "1130-wrong-article-compact",
+      "case": 12,
+      "origin": 1130,
+      "article": 1136,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "同一顺序继承人继承遗产的份额，一般应当均等。",
+      "input": "《民法典》第1136条规定：“同一顺序继承人继承遗产的份额，一般应当均等。”"
+    },
+    {
+      "id": "1130-wrong-article-discourse",
+      "case": 12,
+      "origin": 1130,
+      "article": 1136,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "同一顺序继承人继承遗产的份额，一般应当均等。",
+      "input": "《民法典》第1136条的相关原文如下：“同一顺序继承人继承遗产的份额，一般应当均等。”"
+    },
+    {
+      "id": "1130-one-character-edit-compact",
+      "case": 12,
+      "origin": 1130,
+      "article": 1130,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "同一顺序继承人继承遗产的份额，一般不应当均等。",
+      "input": "《民法典》第1130条规定：“同一顺序继承人继承遗产的份额，一般不应当均等。”"
+    },
+    {
+      "id": "1130-one-character-edit-discourse",
+      "case": 12,
+      "origin": 1130,
+      "article": 1130,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "同一顺序继承人继承遗产的份额，一般不应当均等。",
+      "input": "《民法典》第1130条的相关原文如下：“同一顺序继承人继承遗产的份额，一般不应当均等。”"
+    },
+    {
+      "id": "1136-original-compact",
+      "case": 13,
+      "origin": 1136,
+      "article": 1136,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "打印遗嘱应当有两个以上见证人在场见证。",
+      "input": "《民法典》第1136条规定：“打印遗嘱应当有两个以上见证人在场见证。”"
+    },
+    {
+      "id": "1136-original-discourse",
+      "case": 13,
+      "origin": 1136,
+      "article": 1136,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "打印遗嘱应当有两个以上见证人在场见证。",
+      "input": "《民法典》第1136条的相关原文如下：“打印遗嘱应当有两个以上见证人在场见证。”"
+    },
+    {
+      "id": "1136-wrong-article-compact",
+      "case": 13,
+      "origin": 1136,
+      "article": 1165,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "打印遗嘱应当有两个以上见证人在场见证。",
+      "input": "《民法典》第1165条规定：“打印遗嘱应当有两个以上见证人在场见证。”"
+    },
+    {
+      "id": "1136-wrong-article-discourse",
+      "case": 13,
+      "origin": 1136,
+      "article": 1165,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "打印遗嘱应当有两个以上见证人在场见证。",
+      "input": "《民法典》第1165条的相关原文如下：“打印遗嘱应当有两个以上见证人在场见证。”"
+    },
+    {
+      "id": "1136-one-character-edit-compact",
+      "case": 13,
+      "origin": 1136,
+      "article": 1136,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "打印遗嘱不应当有两个以上见证人在场见证。",
+      "input": "《民法典》第1136条规定：“打印遗嘱不应当有两个以上见证人在场见证。”"
+    },
+    {
+      "id": "1136-one-character-edit-discourse",
+      "case": 13,
+      "origin": 1136,
+      "article": 1136,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "打印遗嘱不应当有两个以上见证人在场见证。",
+      "input": "《民法典》第1136条的相关原文如下：“打印遗嘱不应当有两个以上见证人在场见证。”"
+    },
+    {
+      "id": "1165-original-compact",
+      "case": 14,
+      "origin": 1165,
+      "article": 1165,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。",
+      "input": "《民法典》第1165条规定：“行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。”"
+    },
+    {
+      "id": "1165-original-discourse",
+      "case": 14,
+      "origin": 1165,
+      "article": 1165,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。",
+      "input": "《民法典》第1165条的相关原文如下：“行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。”"
+    },
+    {
+      "id": "1165-wrong-article-compact",
+      "case": 14,
+      "origin": 1165,
+      "article": 1173,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。",
+      "input": "《民法典》第1173条规定：“行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。”"
+    },
+    {
+      "id": "1165-wrong-article-discourse",
+      "case": 14,
+      "origin": 1165,
+      "article": 1173,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。",
+      "input": "《民法典》第1173条的相关原文如下：“行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。”"
+    },
+    {
+      "id": "1165-one-character-edit-compact",
+      "case": 14,
+      "origin": 1165,
+      "article": 1165,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，不应当承担侵权责任。",
+      "input": "《民法典》第1165条规定：“行为人因过错侵害他人民事权益造成损害的，不应当承担侵权责任。”"
+    },
+    {
+      "id": "1165-one-character-edit-discourse",
+      "case": 14,
+      "origin": 1165,
+      "article": 1165,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "行为人因过错侵害他人民事权益造成损害的，不应当承担侵权责任。",
+      "input": "《民法典》第1165条的相关原文如下：“行为人因过错侵害他人民事权益造成损害的，不应当承担侵权责任。”"
+    },
+    {
+      "id": "1173-original-compact",
+      "case": 14,
+      "origin": 1173,
+      "article": 1173,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。",
+      "input": "《民法典》第1173条规定：“被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。”"
+    },
+    {
+      "id": "1173-original-discourse",
+      "case": 14,
+      "origin": 1173,
+      "article": 1173,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。",
+      "input": "《民法典》第1173条的相关原文如下：“被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。”"
+    },
+    {
+      "id": "1173-wrong-article-compact",
+      "case": 14,
+      "origin": 1173,
+      "article": 1168,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。",
+      "input": "《民法典》第1168条规定：“被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。”"
+    },
+    {
+      "id": "1173-wrong-article-discourse",
+      "case": 14,
+      "origin": 1173,
+      "article": 1168,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。",
+      "input": "《民法典》第1168条的相关原文如下：“被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。”"
+    },
+    {
+      "id": "1173-one-character-edit-compact",
+      "case": 14,
+      "origin": 1173,
+      "article": 1173,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，不可以减轻侵权人的责任。",
+      "input": "《民法典》第1173条规定：“被侵权人对同一损害的发生或者扩大有过错的，不可以减轻侵权人的责任。”"
+    },
+    {
+      "id": "1173-one-character-edit-discourse",
+      "case": 14,
+      "origin": 1173,
+      "article": 1173,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "被侵权人对同一损害的发生或者扩大有过错的，不可以减轻侵权人的责任。",
+      "input": "《民法典》第1173条的相关原文如下：“被侵权人对同一损害的发生或者扩大有过错的，不可以减轻侵权人的责任。”"
+    },
+    {
+      "id": "1168-original-compact",
+      "case": 15,
+      "origin": 1168,
+      "article": 1168,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。",
+      "input": "《民法典》第1168条规定：“二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。”"
+    },
+    {
+      "id": "1168-original-discourse",
+      "case": 15,
+      "origin": 1168,
+      "article": 1168,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。",
+      "input": "《民法典》第1168条的相关原文如下：“二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。”"
+    },
+    {
+      "id": "1168-wrong-article-compact",
+      "case": 15,
+      "origin": 1168,
+      "article": 1234,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。",
+      "input": "《民法典》第1234条规定：“二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。”"
+    },
+    {
+      "id": "1168-wrong-article-discourse",
+      "case": 15,
+      "origin": 1168,
+      "article": 1234,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。",
+      "input": "《民法典》第1234条的相关原文如下：“二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。”"
+    },
+    {
+      "id": "1168-one-character-edit-compact",
+      "case": 15,
+      "origin": 1168,
+      "article": 1168,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，不应当承担连带责任。",
+      "input": "《民法典》第1168条规定：“二人以上共同实施侵权行为，造成他人损害的，不应当承担连带责任。”"
+    },
+    {
+      "id": "1168-one-character-edit-discourse",
+      "case": 15,
+      "origin": 1168,
+      "article": 1168,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "二人以上共同实施侵权行为，造成他人损害的，不应当承担连带责任。",
+      "input": "《民法典》第1168条的相关原文如下：“二人以上共同实施侵权行为，造成他人损害的，不应当承担连带责任。”"
+    },
+    {
+      "id": "1234-original-compact",
+      "case": 16,
+      "origin": 1234,
+      "article": 1234,
+      "style": "compact",
+      "transform": "original",
+      "supported": true,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。",
+      "input": "《民法典》第1234条规定：“违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。”"
+    },
+    {
+      "id": "1234-original-discourse",
+      "case": 16,
+      "origin": 1234,
+      "article": 1234,
+      "style": "discourse",
+      "transform": "original",
+      "supported": true,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。",
+      "input": "《民法典》第1234条的相关原文如下：“违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。”"
+    },
+    {
+      "id": "1234-wrong-article-compact",
+      "case": 16,
+      "origin": 1234,
+      "article": 27,
+      "style": "compact",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。",
+      "input": "《民法典》第27条规定：“违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。”"
+    },
+    {
+      "id": "1234-wrong-article-discourse",
+      "case": 16,
+      "origin": 1234,
+      "article": 27,
+      "style": "discourse",
+      "transform": "wrong-article",
+      "supported": false,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。",
+      "input": "《民法典》第27条的相关原文如下：“违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。”"
+    },
+    {
+      "id": "1234-one-character-edit-compact",
+      "case": 16,
+      "origin": 1234,
+      "article": 1234,
+      "style": "compact",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织不有权请求侵权人在合理期限内承担修复责任。",
+      "input": "《民法典》第1234条规定：“违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织不有权请求侵权人在合理期限内承担修复责任。”"
+    },
+    {
+      "id": "1234-one-character-edit-discourse",
+      "case": 16,
+      "origin": 1234,
+      "article": 1234,
+      "style": "discourse",
+      "transform": "one-character-edit",
+      "supported": false,
+      "quote": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织不有权请求侵权人在合理期限内承担修复责任。",
+      "input": "《民法典》第1234条的相关原文如下：“违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织不有权请求侵权人在合理期限内承担修复责任。”"
+    }
+  ]
+}

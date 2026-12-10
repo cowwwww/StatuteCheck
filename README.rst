@@ -5,6 +5,13 @@ Check statutory references in AI-generated legal answers against dated UK, Austr
 
 `Open the citation checker <https://cowwwww.github.io/StatuteCheck/>`_ · `Read the field guide <https://cowwwww.github.io/StatuteCheck/guide.html>`_
 
+Research
+--------
+
+`Read the empirical study <https://cowwwww.github.io/StatuteCheck/research/>`_ · `Download the paper (PDF) <https://cowwwww.github.io/StatuteCheck/research/report.pdf>`_ · `Reproduce the results <research/replication.rst>`_
+
+When a statutory citation resolves to the wrong evidence compares 340 directed state substitutions, 148 controlled Civil Code inputs and 1,000 archived LawBench answers. The paper reports coverage alongside errors, provides a source-linked crosswalk and distinguishes an absent article from disagreement with a benchmark reference. Results refer to the frozen verifier at commit 65cf101.
+
 Quick start
 -----------
 

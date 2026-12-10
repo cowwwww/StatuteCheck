@@ -61,3 +61,22 @@ test('named Chinese law without an article requests a pinpoint',()=>{
   const [f]=audit('根据《民法典》处理。',corpus).findings;
   assert.equal(f.status,'review'); assert.equal(f.jurisdiction,'CN'); assert.ok(f.source);
 });
+test('Chinese literal quotation introductions keep the article boundary', () => {
+  const art = '《民法典》第二十七条';
+  const literal = '父母是未成年子女的监护人。';
+  for (const intro of ['的相关原文如下：', '的规定：', '条文为：', '的原文：']) {
+    const [row] = audit(art + intro + '“' + literal + '”', corpus).findings;
+    assert.equal(row.status, 'quote', intro);
+  }
+  assert.equal(audit(art+'的相关原文如下：“监护一律由法院承担。”', corpus).findings[0].status, 'mismatch');
+  for (const intro of ['。申请人说：', '，律师的意见如下：', ' 第二十八条规定：']) {
+    assert.equal(audit(art + intro + '“' + literal + '”', corpus).findings[0].status, 'located');
+  }
+});
+test('replay the Civil Code quotation challenge after the parser correction', () => {
+  const challenge = JSON.parse(readFileSync(new URL('../research/data/quotations.json', import.meta.url)));
+  for (const row of challenge.cases) {
+    const findings = audit(row.input, corpus).findings;
+    assert.deepEqual(findings.map(f => f.status), [row.supported ? 'quote' : 'mismatch'], row.id);
+  }
+});
