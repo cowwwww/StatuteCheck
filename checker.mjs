@@ -1,0 +1,82 @@
+// Resolve explicit UK Act and section references against a dated local index.
+const marker = /(\bsections?|\bss?\.?|§§?)[ \t]*(\d+[a-zA-Z]*)([ \t]*(?:\([ \t]*[a-zA-Z0-9]+[ \t]*\)[ \t]*)*)/gi;
+const listTail = /^\s*(?:[-–—,]|and\b|to\b)\s*(?:s\.?\s*)?(?:\d|\()/i;
+const escape = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const normalize = value => value.normalize('NFKC').toLowerCase()
+  .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+
+function identifyAct(before, after, acts) {
+  const candidates = [];
+  for (const act of acts) {
+    const title = escape(act.title);
+    const left = before.match(new RegExp('\\b' + title + '(?:\\s*\\(UK\\))?[,;: \\t]*$', 'i'));
+    const right = after.match(new RegExp('^[ \\t,]*(?:(?:of|under)\\s+)?(?:the\\s+)?' + title + '\\b(?:\\s*\\(UK\\))?', 'i'));
+    if (left) candidates.push({act, left: left[0].length, right: 0});
+    if (right) candidates.push({act, left: 0, right: right[0].length});
+  }
+  return candidates.length === 1 ? candidates[0] : null;
+}
+
+function associatedQuote(left, right) {
+  const following = right.match(/^[ \t,:—–-]*(?:(?:provides|states|reads|says)(?: that)?[ \t,:—–-]*)?(?:“([^”\n]+)”|"([^"\n]+)")/i);
+  if (following) return following[1] ?? following[2];
+  const preceding = left.match(/(?:“([^“”\n]+)”|"([^"\n]+)")\s*[,;(]?\s*(?:(?:under|per|see|in)\s+(?:the\s+)?)?$/i);
+  return preceding ? preceding[1] ?? preceding[2] : null;
+}
+
+export function audit(input, corpus) {
+  const findings = [];
+  for (const match of input.matchAll(marker)) {
+    const raw = match[0].trimEnd();
+    const before = input.slice(Math.max(0, match.index - 260), match.index);
+    const after = input.slice(match.index + raw.length, match.index + raw.length + 2000);
+    const owner = identifyAct(before, after, corpus.acts);
+    const start = match.index - (owner?.left ?? 0);
+    const end = match.index + raw.length + (owner?.right ?? 0);
+    const row = {citation: input.slice(start, end), start, end, status: 'review', detail: '', source: null};
+    findings.push(row);
+    if (listTail.test(after) || /^(sections|ss\.?|§§)$/i.test(match[1])) {
+      row.detail = 'Grouped references need individual review. Enter each section with its Act title.'; continue;
+    }
+    if (/^(?:\.\d|\s*\()/.test(after) && !/^\s*\(UK\)/i.test(after)) {
+      row.detail = 'Additional pinpoint notation needs manual review.'; continue;
+    }
+    if (!owner || /^\s*\((?:Cth|NSW|Vic|Qld|NZ|WA|SA|Tas|ACT|NT)\)/i.test(input.slice(end))) {
+      row.detail = 'A supported UK Act could not be identified unambiguously next to this reference.'; continue;
+    }
+    const {act} = owner;
+    const number = match[2].toUpperCase();
+    const parts = [...match[3].matchAll(/\(\s*([a-z0-9]+)\s*\)/gi)].map(m => m[1].toLowerCase());
+    const section = act.sections[number];
+    row.source = act.base + '/' + corpus.date;
+    if (!section) {
+      row.status = 'missing'; row.detail = 'This section number was not found in the indexed body of this Act.'; continue;
+    }
+    row.source = act.base + '/section/' + number + '/' + corpus.date;
+    row.heading = section.heading;
+    const path = parts.join('-');
+    if (path && !Object.hasOwn(section.blocks, path)) {
+      row.detail = 'The section is indexed, but this subdivision could not be located. Inspect the official structure.'; continue;
+    }
+    const lines = Object.entries(section.blocks)
+      .filter(([key]) => !path || key === path || key.startsWith(path + '-'))
+      .flatMap(([, values]) => values);
+    if (!lines.some(line => /[a-z]{2}/i.test(line)) || /^\W*repealed\W*$/i.test(section.heading)) {
+      row.detail = 'The source contains a placeholder or no substantive indexed wording. Check its status.'; continue;
+    }
+    const quote = associatedQuote(input.slice(Math.max(0,start-2000),start), input.slice(end,end+2000));
+    row.quote = quote;
+    const needle = quote && normalize(quote);
+    const quotedWords = needle && new RegExp('(?<![\\p{L}\\p{N}])' + escape(needle) + '(?![\\p{L}\\p{N}])', 'u');
+    const found = quotedWords && lines.find(line => quotedWords.test(normalize(line)));
+    row.excerpt = (found || lines.find(line => line.trim()) || '').slice(0, 900);
+    if (quote) {
+      row.status = found ? 'quote' : 'mismatch';
+      row.detail = found ? 'The quoted wording occurs in this provision.' :
+        'The quoted wording was not found as a continuous passage in one indexed text block. Compare the source for edits or omissions.';
+    } else {
+      row.status = 'located'; row.detail = 'Reference located. Review the legal claim against the official text.';
+    }
+  }
+  return {snapshot: corpus.date, findings};
+}
