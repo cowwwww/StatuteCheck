@@ -46,3 +46,22 @@ republication (https://paper.people.com.cn/rmrbwap/html/2020-06/02/nw.D110000ren
 Require agreement of both publications for each assigned label. Neither is the
 Weihai PDF used to build the system index. This change concerns source acquisition;
 the aggregate Australian transfer counts had already been computed.
+
+C. External benchmark audit (exploratory extension)
+--------------------------------------------------
+
+After A and B, and before inspecting prediction counts, add an external test
+on previously published model answers. Use every record in LawBench task 3-2
+(scenario-based article prediction), zero-shot GPT4 and GPT-3.5-turbo-0613,
+at revision e30981bb3ff54c41571f222e0b23e92d27375388. These two releases
+answer the same benchmark questions. Run the frozen checker on the untouched
+prediction field. Report the full denominator for finding any review signal
+and for making a literal quotation decision. Separately seek explicit Civil
+Code article / quoted-text pairs in the raw predictions with a documented
+reference extractor. Compare their literal attribution against both independent
+2020 copies used in B. Report agreement, abstentions and coverage, plus
+counts for each model. Describe recognised non-verbatim language as a literal
+mismatch only. Answers outside those eligibility rules remain unlabelled.
+Comparison concerns historical benchmark answers and cannot estimate the
+frequency of hallucinations in present-day legal practice. Release record IDs,
+hashes and derived labels; keep original predictions in the upstream release.
