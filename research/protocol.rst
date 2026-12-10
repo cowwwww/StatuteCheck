@@ -35,3 +35,14 @@ Sources
 * Court-selected statutory passages: https://www.court.gov.cn/zixun/xiangqing/386521.html
 * Independent reference copy: https://www.fxhz.gov.cn/hzq/file/2022-04-26/1650939952663ff8080818030968f409018063b07e172064.pdf
 * System index provenance and each state's edition: ../data/regions.json
+
+Acquisition amendment (before scoring the quotation experiment)
+--------------------------------------------------------------
+
+The planned reference PDF was large and the first transfer was truncated.
+Use instead the Supreme People's Court's full 2020 enactment
+(https://www.court.gov.cn/zixun/xiangqing/233181.html) and the People's Daily
+republication (https://paper.people.com.cn/rmrbwap/html/2020-06/02/nw.D110000renmrb_20200602_1-15.htm).
+Require agreement of both publications for each assigned label. Neither is the
+Weihai PDF used to build the system index. This change concerns source acquisition;
+the aggregate Australian transfer counts had already been computed.
