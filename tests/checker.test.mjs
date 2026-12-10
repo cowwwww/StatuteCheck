@@ -41,3 +41,13 @@ test('all indexed Acts carry reproducible source metadata',()=>{
     assert.ok(act.xml.endsWith('/'+corpus.date+'/data.xml'));
   }
 });
+test('unindexed named Act without a section remains visible for review',()=>{
+  const [finding]=audit('The Digital Parrot Act 2099 requires registration.',corpus).findings;
+  assert.equal(finding.status,'review'); assert.equal(finding.source,null);
+});
+test('extended fictitious Act title is not matched to the shorter real Act',()=>{
+  assert.deepEqual(audit('Imaginary Consumer Rights Act 2015, s 9',corpus).findings.map(f=>f.status),['review']);
+});
+test('named Act without pinpoint links to its edition',()=>{
+  assert.ok(audit('See the Equality Act 2010.',corpus).findings[0].source.endsWith(corpus.date));
+});

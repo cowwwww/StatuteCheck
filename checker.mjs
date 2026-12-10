@@ -11,7 +11,11 @@ function identifyAct(before, after, acts) {
     const title = escape(act.title);
     const left = before.match(new RegExp('\\b' + title + '(?:\\s*\\(UK\\))?[,;: \\t]*$', 'i'));
     const right = after.match(new RegExp('^[ \\t,]*(?:(?:of|under)\\s+)?(?:the\\s+)?' + title + '\\b(?:\\s*\\(UK\\))?', 'i'));
-    if (left) candidates.push({act, left: left[0].length, right: 0});
+    // A longer named Act can share a suffix with an indexed title.
+    const prefix = left ? before.slice(0, left.index) : '';
+    const extendedTitle = /\b[A-Z][a-z]+\s+$/.test(prefix) &&
+      !/\b(?:The|Under|See|In|Per|Cf|Compare|According to)\s+$/i.test(prefix);
+    if (left && !extendedTitle) candidates.push({act, left: left[0].length, right: 0});
     if (right) candidates.push({act, left: 0, right: right[0].length});
   }
   return candidates.length === 1 ? candidates[0] : null;
@@ -78,5 +82,28 @@ export function audit(input, corpus) {
       row.status = 'located'; row.detail = 'Reference located. Review the legal claim against the official text.';
     }
   }
+  // Surface named Acts even when the author omitted a section number.
+  const titles = /\b(?:[A-Z][\w’'-]*[ \t]+(?:(?:of|the|and|for)[ \t]+)?){1,8}Act[ \t]+\d{4}\b/g;
+  for (const match of input.matchAll(titles)) {
+    const title = match[0].replace(/^(?:(?:Under|See|The|In|Per|Compare)\s+)+/i, '');
+    const end = match.index + match[0].length;
+    const start = end - title.length;
+    if (findings.some(row => start < row.end && end > row.start)) continue;
+    const adjacent = findings.find(row => row.status === 'review' && !row.source &&
+      ((row.end <= start && /^\s*(?:(?:of|under)\s+)?(?:the\s+)?$/i.test(input.slice(row.end,start))) ||
+       (row.start >= end && /^(?:\s*\([A-Za-z.]+\))?[, \t]*$/.test(input.slice(end,row.start)))));
+    if (adjacent) {
+      adjacent.start = Math.min(start, adjacent.start);
+      adjacent.end = Math.max(end, adjacent.end);
+      adjacent.citation = input.slice(adjacent.start, adjacent.end);
+      continue;
+    }
+    const act = corpus.acts.find(item => normalize(item.title) === normalize(title));
+    findings.push({citation: title, start, end, status: 'review',
+      source: act ? act.base + '/' + corpus.date : null,
+      detail: act ? 'This Act is indexed. Supply an explicit section number to check a provision.' :
+        'This Act title and year could not be resolved in this library. Check the jurisdiction, name and year.'});
+  }
+  findings.sort((a,b) => a.start - b.start);
   return {snapshot: corpus.date, findings};
 }
