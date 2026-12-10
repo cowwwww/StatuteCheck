@@ -65,3 +65,14 @@ mismatch only. Answers outside those eligibility rules remain unlabelled.
 Comparison concerns historical benchmark answers and cannot estimate the
 frequency of hallucinations in present-day legal practice. Release record IDs,
 hashes and derived labels; keep original predictions in the upstream release.
+
+External secondary analysis (specified after viewing the initial coverage
+totals). The five eligible Civil Code quote pairs leave the scope of the
+public dataset largely unexamined. Compare the explicit statute and article in
+each model answer with the upstream reference across all statutes. Retain
+only records with a single distinct title/number pair on both sides. Require
+book-title brackets, remove a leading 中华人民共和国 for comparison and
+normalise Chinese or Arabic numerals. Exclude article-suffix or grouped
+references rather than collapsing them. Compare both model releases on their
+common set of eligible prompts. Differences from the supplied reference are
+reference disagreements, not independently adjudicated legal errors.
